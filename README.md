@@ -94,6 +94,4 @@ const tabrez = {
 
 \<h3 align="center">✨ Code. Create. Innovate. Repeat. ✨\</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:8A2BE2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:36BCF7,100:8A2BE2\&height=120\&section=footer)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:8A2BE2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:36BCF7,100:8A2BE2\&height=120\&section=footer)" width="100%" /> \</p>
