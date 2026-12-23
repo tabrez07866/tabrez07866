@@ -37,7 +37,7 @@ const tabrez = {
 
 **Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python,java,mysql&theme=dark" alt="Node.js, Express, MongoDB, Python, Java, MySQL" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python,django,mysql&theme=dark" alt="Node.js, Express, MongoDB, Python, django, MySQL" />
 
 **Tools & Platforms**
 
